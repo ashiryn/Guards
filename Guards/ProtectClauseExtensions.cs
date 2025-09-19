@@ -203,7 +203,7 @@ public static class ProtectClauseExtensions
     public static bool Default<T>(this Protected guardClause, T input,
                                   string parameterName, string? message = null)
     {
-        if (EqualityComparer<T>.Default.Equals(input, default) || input == null)
+        if (EqualityComparer<T>.Default.Equals(input, default!) || input == null)
         {
             LogManager
                 .LogGuard($"Required parameter {parameterName} is Empty, {message ?? "unable to proceed"}",

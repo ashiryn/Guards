@@ -168,7 +168,7 @@ public static class GuardClauseExtensions
     public static T Default<T>(this Guarded guardedClause, T input,
                                string parameterName, string? message = null)
     {
-        if (EqualityComparer<T>.Default.Equals(input, default) || input == null)
+        if (EqualityComparer<T>.Default.Equals(input, default!) || input == null)
         {
             throw new
                 ArgumentException(message ?? $"Required parameter {parameterName} was Default value for type {typeof(T).Name}.",
