@@ -14,9 +14,9 @@
         <RepositoryUrl>https://github.com/ashiryn/Guards</RepositoryUrl>
         <Company>FluffyVoid</Company>
         <Product>FluffyVoid.Guards</Product>
-        <AssemblyVersion>1.0.3</AssemblyVersion>
-        <FileVersion>1.0.3</FileVersion>
-        <Version>1.0.3</Version>
+        <AssemblyVersion>1.0.4</AssemblyVersion>
+        <FileVersion>1.0.4</FileVersion>
+        <Version>1.0.4</Version>
     </PropertyGroup>
 
     <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
@@ -28,7 +28,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="FluffyVoid.Logging" Version="1.0.2" />
+        <PackageReference Include="FluffyVoid.Logging" Version="1.0.3" />
     </ItemGroup>
 	<ItemGroup>
         <None Include="bin/$(Configuration)/FluffyVoid.Guards.xml" Pack="true">
