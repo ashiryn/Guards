@@ -28,7 +28,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="FluffyVoid.Logging" Version="1.0.2" />
+        <PackageReference Include="FluffyVoid.Logging" Version="1.0.3" />
     </ItemGroup>
 	<ItemGroup>
         <None Include="bin/$(Configuration)/FluffyVoid.Guards.xml" Pack="true">
